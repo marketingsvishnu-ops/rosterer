@@ -1,87 +1,51 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Deepak Traders</title>
-</head>
-<body>
+<!-- ICE SUPER WhatsApp Connect Button -->
+<a href="https://wa.link/icesuper1"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Connect with ICE SUPER on WhatsApp">
+  <span class="whatsapp-icon">☏</span>
+  <span>Connect on WhatsApp</span>
+</a>
 
-<header>
-    <h1>THE DEEPAK TRADERS</h1>
-    <p>Your Trusted Trading Partner</p>
+<style>
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  z-index: 99999;
+  transition: 0.3s ease;
+}
 
-    <nav>
-        <a href="#home">Home</a> |
-        <a href="#about">About Us</a> |
-        <a href="#products">Products</a> |
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+.whatsapp-float:hover {
+  background: #128C7E;
+  transform: scale(1.05);
+  color: white;
+}
 
-<hr>
+.whatsapp-icon {
+  font-size: 23px;
+}
 
-<section id="home">
-    <h2>Welcome to The Deepak Traders</h2>
-    <p>Quality Products | Best Prices | Trusted Service</p>
-    <button onclick="location.href='#products'">
-        Explore Products
-    </button>
-</section>
-
-<hr>
-
-<section id="about">
-    <h2>About Us</h2>
-    <p>
-        Welcome to The Deepak Traders.
-        We provide quality products and reliable
-        trading services to our customers.
-    </p>
-</section>
-
-<hr>
-
-<section id="products">
-    <h2>Our Products</h2>
-
-    <div>
-        <h3>Product 1</h3>
-        <p>Quality products at affordable prices.</p>
-    </div>
-
-    <div>
-        <h3>Product 2</h3>
-        <p>Best quality and reliable service.</p>
-    </div>
-
-    <div>
-        <h3>Product 3</h3>
-        <p>Customer satisfaction is our priority.</p>
-    </div>
-</section>
-
-<hr>
-
-<section id="contact">
-    <h2>Contact Us</h2>
-    <form>
-        <input type="text" placeholder="Your Name" required>
-        <br><br>
-        <input type="email" placeholder="Your Email" required>
-        <br><br>
-        <textarea placeholder="Your Message"></textarea>
-        <br><br>
-        <button type="submit">Send Message</button>
-    </form>
-</section>
-
-<hr>
-
-<footer>
-    <p>© 2026 The Deepak Traders. All Rights Reserved.</p>
-</footer>
-
-</body>
-</html>
+@media (max-width: 600px) {
+  .whatsapp-float {
+    bottom: 18px;
+    right: 15px;
+    padding: 12px 17px;
+    font-size: 13px;
+  }
+}
+</style>
